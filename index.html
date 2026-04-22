@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Equipment Brochure Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Gym<span>Brochure</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">Light Mode</button>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <h1>Train Smarter with Premium Gym Equipment</h1>
+        <p>
+          Explore a brochure-style catalog of high-performance gym equipment
+          for cardio, strength, and accessories. Build your ideal training setup.
+        </p>
+        <a href="#gallery" class="cta-btn">Explore Equipment</a>
+      </div>
+      <div class="hero-highlight" aria-hidden="true">
+        <div class="pulse-ring"></div>
+        <div class="pulse-ring delay"></div>
+        <div class="hero-badge">Fitness Catalog 2026</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="about section container" id="about">
+      <h2>About This Website</h2>
+      <p>
+        The Gym Equipment Brochure Website is a modern, responsive one-page showcase
+        designed to present essential equipment in a clean and engaging layout.
+      </p>
+      <p class="owner-line">
+        <strong>Owner:</strong> Trisha Camille M. Sotana
+      </p>
+    </section>
+
+    <section class="gallery section container" id="gallery">
+      <div class="section-header">
+        <h2>Equipment Gallery</h2>
+        <p>Use filters to quickly browse by category.</p>
+      </div>
+
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cardio">Cardio</button>
+        <button class="filter-btn" data-filter="strength">Strength</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+
+      <div class="equipment-grid" id="equipmentGrid">
+        <article class="equipment-card" data-category="cardio">
+          <div class="icon-box">🏃</div>
+          <h3>Treadmill</h3>
+          <p>Boost endurance with adjustable speed and incline for efficient runs.</p>
+        </article>
+
+        <article class="equipment-card" data-category="strength">
+          <div class="icon-box">🏋️</div>
+          <h3>Dumbbells</h3>
+          <p>Versatile free weights for strength training across all muscle groups.</p>
+        </article>
+
+        <article class="equipment-card" data-category="strength">
+          <div class="icon-box">🦾</div>
+          <h3>Barbell</h3>
+          <p>Essential for compound lifts like squats, deadlifts, and presses.</p>
+        </article>
+
+        <article class="equipment-card" data-category="strength">
+          <div class="icon-box">💪</div>
+          <h3>Bench Press</h3>
+          <p>Build upper body power with stable support for pressing movements.</p>
+        </article>
+
+        <article class="equipment-card" data-category="cardio">
+          <div class="icon-box">🚴</div>
+          <h3>Stationary Bike</h3>
+          <p>Low-impact cardio machine ideal for endurance and recovery sessions.</p>
+        </article>
+
+        <article class="equipment-card" data-category="accessories">
+          <div class="icon-box">⚙️</div>
+          <h3>Kettlebells</h3>
+          <p>Dynamic tool for swings, carries, and functional strength routines.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="details section container" id="details">
+      <div class="section-header">
+        <h2>Equipment Details</h2>
+        <p>Tap or click each card to expand quick product highlights.</p>
+      </div>
+
+      <div class="details-grid">
+        <article class="detail-card">
+          <h3>Treadmill</h3>
+          <p>Supports interval and endurance training with speed and incline control.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Dumbbells</h3>
+          <p>Perfect for progressive overload, unilateral training, and home gyms.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Barbell</h3>
+          <p>Designed for heavy lifts and full-body strength progression programs.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Bench Press</h3>
+          <p>Offers secure posture and support for chest, shoulder, and triceps work.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Stationary Bike</h3>
+          <p>Ideal for heart health, stamina building, and low-impact conditioning.</p>
+        </article>
+        <article class="detail-card">
+          <h3>Kettlebells</h3>
+          <p>Great for explosive power, core engagement, and mobility-focused drills.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section container" id="contact">
+      <div class="section-header">
+        <h2>Contact</h2>
+        <p>Send us a message (UI only, no backend submission).</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Owned and Developed by Trisha Camille M. Sotana</p>
+      <p>&copy; 2026 Gym Equipment Brochure Website. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
